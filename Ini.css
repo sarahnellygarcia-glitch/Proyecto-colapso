@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    min-height: 100vh;
+    background-image: url(Img/Estanteria.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.form-formulario{
+width: 400px;
+background-color: #f3c785;
+padding: 36px;
+margin: auto;
+margin-top: 100px;
+border-radius: 4px;
+font-family: 'roboto';
+color: #462f03;
+box-shadow: 7px 13px 37px;
+}
+.form-formulario h4{
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 10px;    
+}
+.form-formulario h3{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+.controls {
+    width: 325px;
+    display: block;
+    background: #ffffff;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    border: 1px solid #754309;
+    font-family: 'roboto';
+    color: #703905;
+}
+.form-formulario p{
+height: 40px;
+text-align: center;
+font-size: 18px;
+line-height: 20px;
+}
+.form-formulario a {
+    color: #ffffff;
+    text-decoration: none;
+}
+.form-formulario a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+.form-formulario .botons {
+    width: 325px;
+    background: #ffffff;
+    border: none;
+    padding: 12px;
+    color: #9e651a;
+    margin: 16px 0;
+    font-size: 16px;
+}
+.botons:hover {
+    background: #c7914a;
+}

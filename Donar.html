@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <meta http-equiv="x-UA-Compatible" content="ie=edge">
+    <title>Donar lo no deseado</title>
+    <link rel="stylesheet" href="Don.css">
+</head>
+<body>
+    <header>
+        <div class="contenedor">
+            <div class="logo">
+                <ion-icon name="book"></ion-icon>
+                <span>StoryDrop</span>
+            </div>
+            <div class="controles-usuario">
+                <button><a href="Inicio.html">Iniciar secion</a></button>
+                <button><a href="Registro.html">Registrarte</a></button>
+                <a href="Recepcion.html">
+                    <ion-icon name="home"></ion-icon>
+                </a>
+                <a href="Donar.html">
+                    <ion-icon name="archive"></ion-icon>
+                </a>
+                <a href="Busqueda.html">
+                    <ion-icon name="search"></ion-icon>
+                </a>
+                <a href="">
+                    <ion-icon name="menu"></ion-icon>            
+                </a>
+            </div>
+        </div>
+    </header>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <h2>Donar</h2>
+    <h3>Fotos</h3>
+    <div class="subir-imagen">
+        <label for="imagen" class="cuadro-imagen">
+            <ion-icon name="image"></ion-icon>
+            <p>Seleccionar imagenes</p>
+        </label>
+    <input type="file" id="imagen" accept="image/*" multiple>
+    </div>
+    <div class="Derecho">
+        <h3>Descripción</h3>
+        <textarea class="descripcion" placeholder="Escribe la descripción del libro..."></textarea>
+        <h3>Estado</h3>
+        <textarea class="descripcion" placeholder="Escribe la descripción del Estado..."></textarea>
+        <h3>¿Cuando lo entregaras?</h3>
+        <input type="date" class="fecha">
+    </div>
+</body>
