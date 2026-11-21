@@ -131,13 +131,47 @@ h3{
 .cuadro-imagen:hover{
     background-color: #fff6ea;
 }
-.Derecho{
+#donarLibro{
+    position: relative;
+    left: 70px;
+    top: 100px;
+    width: 150px;
+    height: 50px;
+    background-color: #b48044;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    cursor: pointer;
+}
+#categoria{
+    width: 500px;
+    height: 50px;
+    margin-left: 40px;
+    margin-top: 10px;
+    padding: 10px;
+    border: 2px solid #b48044;
+    border-radius: 10px;
+    font-size: 20px;
+}
+.Derecha{
     position: relative;
     left: 750px;
     top: -550px;
 }
 /*Descripcion y estado*/
-.descripcion{
+#nombre-libro{
+    width: 500px;
+    height: 70px;
+    margin-left: 40px;
+    margin-top: 10px;
+    padding: 10px;
+    border: 2px solid #b48044;
+    border-radius: 10px;
+    font-size: 16px;
+    resize: none;
+}
+#descripcion-libro{
     width: 500px;
     height: 200px;
     margin-left: 40px;
@@ -148,14 +182,58 @@ h3{
     font-size: 16px;
     resize: none;
 }
-/*Cuando*/
-.fecha{
-    width: 300px;
-    height: 40px;
+#idioma{
+    width: 500px;
+    height: 50px;
     margin-left: 40px;
     margin-top: 10px;
-    padding: 5px;
+    padding: 10px;
     border: 2px solid #b48044;
     border-radius: 10px;
     font-size: 16px;
+    resize: none;
+}
+#otro-idioma{
+    width: 500px;
+    height: 60px;
+    margin-left: 40px;
+    margin-top: 10px;
+    padding: 10px;
+    border: 2px solid #b48044;
+    border-radius: 10px;
+    font-size: 16px;
+    resize: none;
+}
+#autor{
+    width: 500px;
+    height: 90px;
+    margin-left: 40px;
+    margin-top: 10px;
+    padding: 10px;
+    border: 2px solid #b48044;
+    border-radius: 10px;
+    font-size: 16px;
+    resize: none;
+}
+#estado{
+    width: 500px;
+    height: 50px;
+    margin-left: 40px;
+    margin-top: 10px;
+    padding: 10px;
+    border: 2px solid #b48044;
+    border-radius: 10px;
+    font-size: 16px;
+    resize: none;
+}
+#descripcion-estado{
+    width: 500px;
+    height: 100px;
+    margin-left: 40px;
+    margin-top: 10px;
+    padding: 10px;
+    border: 2px solid #b48044;
+    border-radius: 10px;
+    font-size: 16px;
+    resize: none;
 }
