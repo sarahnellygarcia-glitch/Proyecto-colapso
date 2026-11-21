@@ -132,8 +132,7 @@ h3{
     background-color: #fff6ea;
 }
 #donarLibro{
-    position: relative;
-    left: 70px;
+    left: 5px;
     top: 100px;
     width: 150px;
     height: 50px;
@@ -157,7 +156,7 @@ h3{
 .Derecha{
     position: relative;
     left: 750px;
-    top: -550px;
+    top: -690px;
 }
 /*Descripcion y estado*/
 #nombre-libro{
