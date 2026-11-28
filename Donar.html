@@ -1,105 +1,235 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1.0">
-    <meta http-equiv="x-UA-Compatible" content="ie=edge">
-    <title>Donar lo no deseado</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <title>Donar lo no deseado - StoryDrop</title>
+
     <link rel="stylesheet" href="Don.css">
 </head>
+
 <body>
+
     <header>
+
         <div class="contenedor">
+
             <div class="logo">
                 <ion-icon name="book"></ion-icon>
                 <span>StoryDrop</span>
             </div>
+
             <div class="controles-usuario">
-                <button><a href="Inicio.html">Iniciar secion</a></button>
-                <button><a href="Registro.html">Registrarte</a></button>
-                <a href="Recepcion.html">
+
+                <button type="button">
+                    <a href="Inicio.html">Iniciar sesión</a>
+                </button>
+
+                <button type="button">
+                    <a href="Registro.html">Registrarte</a>
+                </button>
+
+                <a href="Recepcion.html" title="Inicio">
                     <ion-icon name="home"></ion-icon>
                 </a>
-                <a href="Donar.html">
+
+                <a href="Donar.html" title="Donar">
                     <ion-icon name="archive"></ion-icon>
                 </a>
-                <a href="Busqueda.html">
+
+                <a href="Busqueda.html" title="Buscar">
                     <ion-icon name="search"></ion-icon>
                 </a>
-                <a href="">
-                    <ion-icon name="menu"></ion-icon>            
-                </a>
+
+                <button type="button" id="btn-menu" aria-label="Menú">
+                    <ion-icon name="menu"></ion-icon>
+                </button>
+
             </div>
+
         </div>
+
     </header>
-    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
-    <h2>Donar</h2>
-    <h3>Fotos</h3>
-    <!--Subir imagenes-->
-    <div class="subir-imagen">
-        <label for="imagen" class="cuadro-imagen">
-            <ion-icon name="image"></ion-icon>
-            <p>Seleccionar imagenes</p>
-        </label>
-    <input type="file" id="imagen" accept="image/*" multiple>
-    </div>
-    <!--Categoria del libro-->
-    <h3>Categoría</h3>
-    <select id="categoria" class="estado" required>
-        <option value="" disabled selected>Selecciona una categoría...</option>
-        <option value="AD">Arte y diseño</option>
-        <option value="AB">Autoayuda y bienestar</option>
-        <option value="BM">Biografías y memorias</option>
-        <option value="CT">Ciencia y tecnología</option>
-        <option value="CH">Ciencias sociales y humanidades</option>
-        <option value="CE">Cocina y estilo de vida</option>
-        <option value="EN">Economía y negocios</option>
-        <option value="EI">Educación e idiomas</option>
-        <option value="FC">Fantasía y ciencia ficción</option>
-        <option value="CMN">Cómics, manga y novela gráfica</option>
-        <option value="H">Historia</option>
-        <option value="IJ">Infantil y juvenil</option>
-        <option value="LN">Literatura y novela (general, clásica y contemporánea)</option>
-        <option value="MST">Misterio, suspenso y terror</option>
-        <option value="R">Romance</option>
-    </select><br>
 
-    <!--Boton de donar libro-->
-    <input type="button" id="donarLibro" value="Donar" class="donarLibro">
+    <main class="pagina-donar">
 
-    <!--Descripcion del libro (A la derecha porque esta a la derecha para mas aestetick)-->
-    <div class="Derecha">
-        <h3>Nombre del libro</h3>
-        <textarea id="nombre-libro" class="descripcion" placeholder="Nombre del libro..." required></textarea>
-        <h3>Descripción</h3>
-        <textarea id="descripcion-libro" class="descripcion" placeholder="Escribe la descripción del libro..." required></textarea>
-        <h3>Idioma</h3>
-        <select id="idioma" class="estado" required>
-        <option value="" disabled selected>Selecciona un idioma...</option>
-            <option value="es">Español</option>
-            <option value="en">Inglés</option>
-            <option value="fr">Francés</option>
-            <option value="pt">Portugués</option>
-            <option value="de">Alemán</option>
-            <option value="it">Italiano</option>
-            <option value="ja">Japonés</option>
-            <option value="zh">Chino</option>
-            <option value="otro">Otro idioma</option>
-        </select> <br>
-        <textarea id="otro-idioma" class="descripcion" placeholder="Escribe el otro idioma..." required></textarea> 
-        <h3>Autor</h3>
-        <textarea id="autor" class="descripcion" placeholder="Nombre del Autor..." required></textarea>
-        <h3>Estado del libro</h3>
-        <select id="estado" class="estado" required>
-            <option value="" disabled selected>Selecciona el estado del libro...</option>
-            <option value="1">Nuevo</option>
-            <option value="2">Con rallones</option>
-            <option value="2">Sin algunos pedazos (pequeños)</option>
-            <option value="3">Sin algunas hojas</option>
-            <option value="3">Subrayados</option>
-            <option value="3">Despegado</option>
-        </select> <br>
-        <textarea id="descripcion-estado" class="descripcion" placeholder="Escribe la descripción del Estado mas detallado..." required></textarea>       
-    </div>
+        <h2>Donar para intercambio</h2>
+
+        <div class="grid-donar">
+
+
+            <section class="Izquierda">
+
+                <h3>Fotos</h3>
+
+                <div class="subir-imagen">
+
+                    <label
+                        for="imagen"
+                        class="cuadro-imagen"
+                        id="vista-previa">
+
+                        <ion-icon name="image"></ion-icon>
+
+                        <p>Seleccionar imágenes</p>
+
+                    </label>
+
+                    <input
+                        type="file"
+                        id="imagen"
+                        accept="image/*"
+                        multiple>
+
+                </div>
+
+                <h3>Categoría</h3>
+
+                <select id="categoria" class="estado">
+
+                    <option value="" disabled selected>
+                        Selecciona una categoría...
+                    </option>
+
+                    <option value="Arte y diseño">Arte y diseño</option>
+                    <option value="Autoayuda y bienestar">Autoayuda y bienestar</option>
+                    <option value="Biografías y memorias">Biografías y memorias</option>
+                    <option value="Ciencia y tecnología">Ciencia y tecnología</option>
+                    <option value="Ciencias sociales y humanidades">Ciencias sociales y humanidades</option>
+                    <option value="Cocina y estilo de vida">Cocina y estilo de vida</option>
+                    <option value="Economía y negocios">Economía y negocios</option>
+                    <option value="Educación e idiomas">Educación e idiomas</option>
+                    <option value="Fantasía y ciencia ficción">Fantasía y ciencia ficción</option>
+                    <option value="Cómics, manga y novela gráfica">Cómics, manga y novela gráfica</option>
+                    <option value="Historia">Historia</option>
+                    <option value="Infantil y juvenil">Infantil y juvenil</option>
+                    <option value="Literatura y novela">Literatura y novela</option>
+                    <option value="Misterio, suspenso y terror">Misterio, suspenso y terror</option>
+                    <option value="Romance">Romance</option>
+
+                </select>
+
+                <button
+                    type="button"
+                    id="donarLibro"
+                    class="donarLibro">
+
+                    Donar
+
+                </button>
+
+                <p id="mensaje-estado" class="mensaje-estado"></p>
+
+            </section>
+
+
+            <section class="Derecha">
+
+                <h3>Nombre del libro</h3>
+
+                <textarea
+                    id="nombre-libro"
+                    class="descripcion"
+                    placeholder="Nombre del libro..."></textarea>
+
+                <h3>Descripción</h3>
+
+                <textarea
+                    id="descripcion-libro"
+                    class="descripcion"
+                    placeholder="Escribe la descripción del libro..."></textarea>
+
+                <h3>Idioma</h3>
+
+                <select id="idioma" class="estado">
+
+                    <option value="" disabled selected>
+                        Selecciona un idioma...
+                    </option>
+
+                    <option value="Español">Español</option>
+                    <option value="Inglés">Inglés</option>
+                    <option value="Francés">Francés</option>
+                    <option value="Portugués">Portugués</option>
+                    <option value="Alemán">Alemán</option>
+                    <option value="Italiano">Italiano</option>
+                    <option value="Japonés">Japonés</option>
+                    <option value="Chino">Chino</option>
+                    <option value="otro">Otro idioma</option>
+
+                </select>
+
+                <div id="contenedor-otro-idioma" class="oculto">
+
+                    <textarea
+                        id="otro-idioma"
+                        class="descripcion"
+                        placeholder="Escribe el otro idioma..."></textarea>
+
+                </div>
+
+                <h3>Autor</h3>
+
+                <textarea
+                    id="autor"
+                    class="descripcion"
+                    placeholder="Nombre del Autor..."></textarea>
+
+                <h3>Estado del libro</h3>
+
+                <select id="estado" class="estado">
+
+                    <option value="" disabled selected>
+                        Selecciona el estado del libro...
+                    </option>
+
+                    <option value="Nuevo">Nuevo</option>
+                    <option value="Con rallones">Con rallones</option>
+                    <option value="Sin algunos pedazos (pequeños)">Sin algunos pedazos (pequeños)</option>
+                    <option value="Sin algunas hojas">Sin algunas hojas</option>
+                    <option value="Subrayados">Subrayados</option>
+                    <option value="Despegado">Despegado</option>
+
+                </select>
+
+                <h3>Descripción del estado</h3>
+
+                <textarea
+                    id="descripcion-estado"
+                    class="descripcion"
+                    placeholder="Escribe la descripción del estado más detallada..."></textarea>
+
+            </section>
+
+        </div>
+
+
+        <section class="libros-guardados">
+
+            <h3>Libros publicados para intercambio</h3>
+
+            <div
+                id="lista-donaciones"
+                class="lista-donaciones">
+            </div>
+
+        </section>
+
+    </main>
+
+    <script type="module"
+        src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js">
+    </script>
+
+    <script nomodule
+        src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js">
+    </script>
+
+    <script src="Donar.js"></script>
+
 </body>
+
+</html>
