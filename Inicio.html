@@ -1,24 +1,47 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1.0">
-    <meta http-equiv="x-UA-Compatible" content="ie=edge">
-    <title>Otra vez aqui</title>
-    <link rel="stylesheet" href="Ini.css">
+<title>Otra vez aqui</title>
+<link rel="stylesheet" href="Ini.css">
 </head>
- <body>
-    <section class="form-formulario">
-       <form action="Recepcion.html">
-            <h3>Iniciar sesión</h3>
-            <h4>Bienvenido otra vez</h4>
-            <input class="controls" type="email" name="Correo" id="Correos" placeholder="Ingrese su Correo" required>
-            <input class="controls" type="password" name="Contraseña" id="Contraseñas" placeholder="Ingrese su Contraseña" required> 
-            <p>Estoy deacuerdo con <a href="#">Terminos y Condiciones</a></p>
-            <input class="botons" type="submit" value="Ingresar">
-            <p><a href="Registro.html">¿No tengo cuenta?</a></p>
-       </form>
-    </section>
- </body>
+<body>
+<section class="form-formulario">
+<form id="formLogin">
+<h3>Iniciar sesión</h3>
+<h4>Bienvenido otra vez</h4>
+<input class="controls" type="email" name="Correo" id="Correo" placeholder="Ingrese su Correo" required>
+<input class="controls" type="password" name="Contraseña" id="Contraseña" placeholder="Ingrese su Contraseña" required>
+<p>Estoy deacuerdo con <a href="#">Términos y Condiciones</a></p>
+<input class="botons" type="submit" value="Ingresar">
+<p><a href="Registro.html">¿No tengo cuenta?</a></p>
+<p id="mensaje"></p>
+</form>
+</section>
+<script>
+document.getElementById("formLogin").addEventListener("submit", function(e){
+e.preventDefault();
+let correo = document.getElementById("Correo").value.trim().toLowerCase();
+let pass = document.getElementById("Contraseña").value;
+let mensaje = document.getElementById("mensaje");
+let usuarios = JSON.parse(localStorage.getItem("usuarios")) || [];
+let user = usuarios.find(u => u.correo === correo);
+if(!user){
+mensaje.textContent = "Este correo no está registrado";
+mensaje.style.color = "red";
+return;
+}
+if(user.password !== pass){
+mensaje.textContent = "Contraseña incorrecta";
+mensaje.style.color = "red";
+return;
+}
+localStorage.setItem("sesionActiva", JSON.stringify(user));
+mensaje.textContent = "Bienvenido " + user.nombre;
+mensaje.style.color = "white";
+setTimeout(function(){
+window.location.href = "Principal.html";
+}, 800);
+});
+</script>
+</body>
 </html>
-
