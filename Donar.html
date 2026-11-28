@@ -48,25 +48,25 @@
     <h3>Categoría</h3>
     <select id="categoria" class="estado" required>
         <option value="" disabled selected>Selecciona una categoría...</option>
-        <option value="AD">Arte y diseño</option>
-        <option value="AB">Autoayuda y bienestar</option>
-        <option value="BM">Biografías y memorias</option>
-        <option value="CT">Ciencia y tecnología</option>
-        <option value="CH">Ciencias sociales y humanidades</option>
-        <option value="CE">Cocina y estilo de vida</option>
-        <option value="EN">Economía y negocios</option>
-        <option value="EI">Educación e idiomas</option>
-        <option value="FC">Fantasía y ciencia ficción</option>
-        <option value="CMN">Cómics, manga y novela gráfica</option>
-        <option value="H">Historia</option>
-        <option value="IJ">Infantil y juvenil</option>
-        <option value="LN">Literatura y novela (general, clásica y contemporánea)</option>
-        <option value="MST">Misterio, suspenso y terror</option>
-        <option value="R">Romance</option>
+        <option value="arte-diseño">Arte y diseño</option>
+        <option value="autoayuda">Autoayuda y bienestar</option>
+        <option value="biografias">Biografías y memorias</option>
+        <option value="ciencia-tecnologia">Ciencia y tecnología</option>
+        <option value="ciencias-sociales">Ciencias sociales y humanidades</option>
+        <option value="cocina">Cocina y estilo de vida</option>
+        <option value="economia">Economía y negocios</option>
+        <option value="educacion">Educación e idiomas</option>
+        <option value="fantasia">Fantasía y ciencia ficción</option>
+        <option value="comics">Cómics, manga y novela gráfica</option>
+        <option value="historia">Historia</option>
+        <option value="infantil">Infantil y juvenil</option>
+        <option value="literatura">Literatura y novela (general, clásica y contemporánea)</option>
+        <option value="misterio">Misterio, suspenso y terror</option>
+        <option value="romance">Romance</option>
     </select><br>
 
     <!--Boton de donar libro-->
-    <input type="button" id="donarLibro" value="Donar" class="donarLibro">
+    <input type="button" id="donarLibro" value="Donar" class="donarLibro" onclick="guardarDonacion()">
 
     <!--Descripcion del libro (A la derecha porque esta a la derecha para mas aestetick)-->
     <div class="Derecha">
@@ -102,4 +102,7 @@
         </select> <br>
         <textarea id="descripcion-estado" class="descripcion" placeholder="Escribe la descripción del Estado mas detallado..." required></textarea>       
     </div>
+    <script src="datos.js"></script>
+    <script src="donar.js"></script>
 </body>
+</html>

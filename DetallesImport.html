@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Libro</title>
+    <link rel="stylesheet" href="det.css">
+</head>
+<body>
+    <header>
+        <div class="contenedor">
+            <div class="logo">
+                <ion-icon name="book"></ion-icon>
+                <span>StoryDrop</span>
+            </div>
+            <div class="controles-usuario">
+                <button type="button"><a href="Inicio.html">Iniciar sesión</a></button>
+                <button type="button"><a href="Registro.html">Registrarte</a></button>
+
+                <a href="Recepcion.html" title="Inicio">
+                    <ion-icon name="home"></ion-icon>
+                </a>
+                <a href="Donar.html" title="Donar">
+                    <ion-icon name="archive"></ion-icon>
+                </a>
+                <a href="Busqueda.html" title="Búsqueda">
+                    <ion-icon name="search"></ion-icon>
+                </a>
+            </div>
+        </div>
+    </header>
+    <h2 id="libro-titulo">Cargando libro...</h2>
+    <div class="Subtexto">
+        <h3 id="libro-subtexto"></h3>
+    </div>
+    <div class="slider">
+        <img id="libro-portada" src="" alt="Portada">
+        <img id="libro-contraportada" src="" alt="Contraportada">
+    </div>
+    <div class="Derecho">
+        <h4>Descripcion</h4>
+        <div class="cuadro-descripcion"><h5 id="libro-descripcion"></h5></div>
+        <h4>Estado</h4>
+        <div class="cuadro-estado"><h5 id="libro-estado"></h5></div>
+    </div>
+    <a href="Donar.html" class="button-cambio">Conseguir</a>
+
+    <script src="datos.js"></script>
+    <script src="detalles.js"></script>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

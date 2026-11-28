@@ -1,31 +1,41 @@
 @import url('https://fonts.googleapis.com/css2?family=Playwrite+GB+S+Guides:ital@0;1&display=swap');
 
 :root{
-    background-image: url(Img/Madera\ clara.avif);
     --color-principal: #724e1e;
     --color-texto: #57350e;
+    --color-acento: #b48044;
+    --color-claro: #f1c99b;
 }
 *{
-     margin: 0;
+    margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: "Merriweather", serif;
 }
 body {
-    background-color: var(background-image);
-    padding-top: 60px;
+    background-image: url(Img/Madera\ clara.avif);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: var(--color-texto);
+    padding-top: 70px;
+    padding-bottom: 50px;
 }
 p{
-    font-weight: 20px;
+    font-weight: 400px;
     position: relative;
 }
+.seccion-principal{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px auto 0 auto;
+    padding: 0 35px;
+}
 h2{
-    font-size: 45px;
+    font-size: clamp(28px, 4vw, 45px);
     color: #643911;
-    margin-top: 30px;
-    margin-left: 90px;
-    position: relative;
-    top: 0px;
+    margin: 0;
 }
 .boton-mover{
     background-color: #b48044;
@@ -35,9 +45,6 @@ h2{
     font-size: 16px;
     text-decoration: none;
     display: inline-block;
-    position: relative;
-    left: 1000px;
-    top: -15px;
 }
 
 .boton-mover:hover{
@@ -45,10 +52,11 @@ h2{
 }
 /*Menú*/
 header{
+    background-color: var(--color-acento);
     border: 2px solid rgb(145, 93, 44);
-    background-color: #b48044;
     position: fixed;
     top: 0;
+    left: 0;
     z-index: 100;
     color: var(--color-texto);
     width: 100%;
@@ -88,13 +96,14 @@ header .controles-usuario{
 }
 header .controles-usuario ion-icon{
     font-size: 25px; 
+    color: var(--color-texto);
 }
 header .controles-usuario button{ 
     background-color: #f1c99b; 
     padding: 5px; 
     font-size: 20px; 
     border-radius: 5px; 
-    border: #57350e; 
+    border: 1px solid var(--color-texto); 
     text-decoration: none; 
     width: 125px; 
     height: 30px; 
@@ -108,6 +117,10 @@ header .controles-usuario a{
 }
 /*Libros*/
 .Carrusel-Comics{
+    width: 100%;
+    padding: 30px;
+}
+.carrusel libros educativos{
     width: 100%;
     padding: 30px;
 }
@@ -160,4 +173,25 @@ header .controles-usuario a{
     height: 300px;
     object-fit: cover;
     display: block;
+}
+@media (max-width: 850px){
+    header .contenedor{
+        padding: 0 15px;
+    }
+    header .logo span{
+        font-size: 24px;
+    }
+    header .controles-usuario{
+        gap: 10px;
+    }
+    header .controles-usuario button{
+        width: auto;
+        padding: 5px 10px;
+        font-size: 16px;
+    }
+}
+@media(max-widt: 550px){
+   header .controles-usurio button{
+        display: none;
+    }
 }
