@@ -1,13 +1,13 @@
 function mostrarLibrosCategoria() {
-    const params = new URLSearchParams(window.location.search);
+    const params = new URLSearchParams(window.location.search);/* leer qué botón apretó el usuario en la pantalla anterior*/
     const genero = params.get('genero');
     let i = 0;
- while (i < catalogo.length) {
-    if (catalogo[i].nombre === genero){
+ while (i < catalogo.length) {/*revisa seccion por seccion*/
+    if (catalogo[i].nombre === genero){/*"¿El nombre de este estante (catalogo[i].nombre) es exactamente igual (===) al género que pidió el usuario?".*/
         document.getElementById("titulo-categoria").textContent = catalogo[i].nombre;
         let html = "";
         let j = 0;
-        while (j < catalogo[i].libros.length){
+        while (j < catalogo[i].libros.length){/*empieza recorrer todo desde el cero*/
             let libro = catalogo[i].libros[j];
             html = html + `
                 <div class="Carrusel">
@@ -20,7 +20,7 @@ function mostrarLibrosCategoria() {
                 `;
                 j++;
             }
-            document.getElementById("cuadricula-libros").innerHTML = html;
+            document.getElementById("cuadricula-libros").innerHTML = html;/*mete todo ahi*/
             break;
         }
         i++;

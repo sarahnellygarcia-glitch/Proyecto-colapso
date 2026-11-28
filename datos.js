@@ -1,6 +1,6 @@
 class Libro {
     constructor(id, titulo, categoria, idioma, autor, portada, contraportada, descripcion, estado){
-        this.id = String(id);
+        this.id = String(id); /*"A este libro nuevo que estoy fabricando, ponle el título que me acaban de pasar".*/
         this.titulo = titulo;
         this.categoria = categoria;
         this.idioma = idioma;
@@ -50,14 +50,14 @@ const catalogo = [
     new Categoria("Misterio, suspenso y terror", []),
     new Categoria("Romance", []),
 ];
-function cargarDonacionesDelequipo() {
+function cargarDonacionesDelequipo() { /*revisa si donaron*/
     const datosGuardados = localStorage.getItem("storydrop_libros");
-    if (!datosGuardados) return;
+    if (!datosGuardados) return;/* si no donaron, regresa*/
     
     const listDonaciones = JSON.parse(datosGuardados);
     let k= 0;
     
-    while (k < listDonaciones.length) {
+    while (k < listDonaciones.length) {/*revisa lo que donaron*/
         let d = listDonaciones[k];
 
         let fotoPortada = (d.imagenes && d.imagenes.length > 0) ? d.imagenes: "Img/Portada-Comic-Fantasía.jpeg";
@@ -68,17 +68,17 @@ function cargarDonacionesDelequipo() {
             d.id, 
             d.titulo, 
             d.categoria, 
-            "(" + d.idioma.toUpperCase() + ")",
+            "(" + d.idioma.toUpperCase() + ")",/*lo vueelve todo mayusculas*/
              d.autor, 
              fotoPortada, 
              fotoContra, 
              d.descripcion, 
              estadoCompleto
         );
-        catalogo[0].libros.unshift(libroNuevo);
+        catalogo[0].libros.unshift(libroNuevo);/*Más recientes (Donaciones)" y con ushif lo mete al principio*/
         let m = 1;
-        while (m < catalogo.length) {
-            if (catalogo[m].nombre === d.categoria) {
+        while (m < catalogo.length) {/*ordena los estantes*/
+           if (catalogo[m].nombre === d.categoria) {/*pregunta que si la categoria es igual o no a uno de ellos*/
                 catalogo[m].libros.unshift(libroNuevo);
                 break;
             }

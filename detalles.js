@@ -2,11 +2,12 @@ function cargarDetalle(){
     const params = new URLSearchParams(window.location.search);
     const idBuscado = params.get("id");
     let i = 0;
+    /*lo mismo cuando lepicas al libro lo registra*/
 
     while (i < catalogo.length){
         let j = 0;
-        while (j < catalogo[i].libros.length){
-            let libro = catalogo[i].libros[j];
+        while (j < catalogo[i].libros.length){/*revisa libro por libro*/
+            let libro = catalogo[i].libros[j];/*• Agarra el libro que tiene en la mano en ese momento.*/
             if (libro.id === idBuscado){
                 document.title = libro.titulo + " - StoryDrop";
                 document.getElementById("libro-titulo").textContent = libro.titulo;
