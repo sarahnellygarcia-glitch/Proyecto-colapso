@@ -336,3 +336,24 @@ img{
 .comment-box .comment-submit:hover{
     background: #027ecc;
 }
+@media (max-width: 850px){
+    header .contenedor{
+        padding: 0 15px;
+    }
+    header .logo span{
+        font-size: 24px;
+    }
+    header .controles-usuario{
+        gap: 10px;
+    }
+    header .controles-usuario button{
+        width: auto;
+        padding: 5px 10px;
+        font-size: 16px;
+    }
+}
+@media (max-width: 550px){
+    header .controles-usuario button{
+        display: none;
+    }
+}

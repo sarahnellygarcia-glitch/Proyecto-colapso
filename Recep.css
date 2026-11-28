@@ -116,30 +116,57 @@ header .controles-usuario a{
     text-decoration: none;
 }
 /*Libros*/
-.Carrusel-Comics{
-    width: 100%;
-    padding: 30px;
+.boton-derecha{
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
-.carrusel libros educativos{
-    width: 100%;
-    padding: 30px;
+.Carrusel-wrapper {
+    position: relative;
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
 }
-.Carrusel-Cuentos{
+.Carrusel-contenedor{
     width: 100%;
-    padding: 30px;
+    padding: 10px 35px;
+    overflow: hidden;
 }
-.Carrusel-Libros educativos{
-    width: 100%;
-    padding: 30px;
+.flecha-carrusel{
+    position: static;
+    background-color: var(--color-acento);
+    color: #fff;
+    border: 1px solid var(--color-texto);
+    border-radius: 8px;
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s;
+}
+.flecha-carrusel:hover{
+    background-color: var(--color-principal)
 }
 .Carrusel-track{
     display: flex;
     gap: 20px;
-    justify-content: center;
-    flex-wrap: wrap;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    overflow: auto;
+    scroll-behavior: smooth;
+    padding: 15px 5px;
+    scrollbar-width: none;
+}
+.Carrusel-track::-webkit-scrollbar{
+    display: none;
 }
 .Carrusel{
     width: 250px;
+    flex-shrink: 0;
     background: #c59053;
     border-radius: 5px;
     overflow: hidden;

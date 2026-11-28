@@ -26,27 +26,20 @@
                 <a href="Busqueda.html">
                     <ion-icon name="search"></ion-icon>
                 </a>
-                <a href="">
-                    <ion-icon name="menu"></ion-icon>            
-                </a>
-            </div>
-        </div>
-        <div class="dropdown">
-            <ion-icon name="menu" class="button"></ion-icon>
-            <div class="content">
-                <a href="">Categorías</a>
-                <a href="">Favoritos</a>
-                <a href="">Historial</a>
-                <a href="">Ajustes</a>
-                <a href="">Ayuda</a>
-            </div>
         </div>
     </header>
-    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
     <h2>Buscar libro</h2>
     <div class="barra-busqueda">
-    <ion-icon name="search" class="icono busqueda"></ion-icon>
-    <input type="text" placeholder="Buscar libro...">
+        <ion-icon name="search" class="icono busqueda"></ion-icon>
+        <input type="text" id="caja-busqueda" onkeyup="buscarLibros()" placeholder="Buscar libro...">
     </div>
-</body>    
+    <div id="resultados-busqueda" class="cuadricula-resultados"></div>
+
+    <script src="datos.js"></script>
+    <script src="busqueda.js"></script>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+</body>
+</html>

@@ -22,28 +22,32 @@ function dibujarCatalogo() {
                 j++;
             }
             contenedorPrincipal.innerHTML = contenedorPrincipal.innerHTML + `
-                <div class="seccion-principal">
-                    <h2>${seccion.nombre}</h2>
+                <div class="seccion-principal" style="display: flex; justify-content: space-between; align-items: center;">
+                    <div style="display: flex; flex-direction: row; align-items: center; gap: 10px;">
+                        <h2>${seccion.nombre}</h2>
+                        <button class="flecha-carrusel" onclick="moverIzquierda(${i})">&#10094;</button>
+                        <button class="flecha-carrusel" onclick="moverDerecha(${i})">&#10095;</button>
+                     </div>
                     <a href="categoria.html?genero=${encodeURIComponent(seccion.nombre)}" class="boton-mover">Más</a>
                 </div>
-                <div class="carrusel-wrapper">
-                    <button class="flecha-carrusel izquierda" onclick="moverCarrusel(this, -270)">&#10094;</button>
-                    <div class="carrusel-contenedor">
-                        <div class="Carrusel-track">
-                            ${tarjetasHTML}
-                        </div>
+                <div class="carrusel-contenedor">
+                    <div class="Carrusel-track" id="carrusel-${i}">
+                        ${tarjetasHTML}
+
                     </div>
-                    <button class="flecha-carrusel derecha" onclick="moverCarrusel(this, 270)">&#10095;</button>
                 </div>
             `;
         }
         i++;
     }
 }
-function moverCarrusel(boton, distancia) {
-    const wrapper = boton.parentElement;
-    const track = wrapper.querySelector(".Carrusel-track");
-    track.scrollBy({left: distancia, behavior: "smooth"});
+function moverIzquierda(numero){
+    let carrusel = document.getElementById("carrusel-" + numero);
+    carrusel.scrollLeft = carrusel.scrollLeft - 270;
+}
+
+function moverDerecha(numero){
+    let carrusel = document.getElementById("carrusel-" + numero);
+    carrusel.scrollLeft = carrusel.scrollLeft + 270;
 }
 dibujarCatalogo();
-        
