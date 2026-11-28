@@ -62,7 +62,7 @@ function cargarDonacionesDelequipo() {
 
         let fotoPortada = (d.imagenes && d.imagenes.length > 0) ? d.imagenes: "Img/Portada-Comic-Fantasía.jpeg";
         let fotoContra = (d.imagenes && d.imagenes.length > 1) ? d.imagenes: fotoPortada;
-        let estadoCompleto = d.estadoLibro + ". " + d.detallesEstado;
+        let estadoCompleto = d.estadoLibro + ". " + d.detalleEstado;
 
         let libroNuevo = new Libro(
             d.id, 
@@ -75,7 +75,7 @@ function cargarDonacionesDelequipo() {
              d.descripcion, 
              estadoCompleto
         );
-        catalogo.libros.unshift(libroNuevo);
+        catalogo[0].libros.unshift(libroNuevo);
         let m = 1;
         while (m < catalogo.length) {
             if (catalogo[m].nombre === d.categoria) {
